@@ -1,7 +1,6 @@
 # Makefile for LaTeX CV compilation
 
-DOCKER_IMAGE = oaklight/texlive:science-cn
-DOCKER_PLATFORM ?= linux/amd64
+DOCKER_IMAGE = oaklight/texlive:alpine-science-cn
 
 SOURCE = resume.tex
 PDF = resume.pdf
@@ -10,7 +9,6 @@ TEXLIVE_CACHE_VOLUME = latex-texlive-cache
 LUAOTFLOAD_CACHE_VOLUME = latex-luaotfload-cache
 
 DOCKER_RUN = docker run --rm \
-	--platform $(DOCKER_PLATFORM) \
 	-v $(CURDIR):/workspace \
 	-v $(TEXLIVE_CACHE_VOLUME):/root/.texlive2023/texmf-var \
 	-v $(LUAOTFLOAD_CACHE_VOLUME):/var/lib/texmf/luatex-cache \
