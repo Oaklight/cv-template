@@ -2,7 +2,7 @@
 
 [中文](README_zh.md) | English
 
-A standalone LaTeX CV template for academic and professional use.
+A standalone LaTeX CV template for master's applications, career transition, and general academic/professional use.
 
 ## Build
 
@@ -22,34 +22,35 @@ The Makefile uses Docker image `oaklight/texlive:alpine-science-cn`, so no local
 
 Start with:
 
-- `resume.tex` — name, contact links, and section order
-- `sections/summary.tex` — research interests or academic profile
-- `sections/education.tex` — degrees, coursework, thesis
-- `sections/research_experience.tex` — lab, thesis, and research work
-- `sections/publications.tex` — papers, posters, talks, manuscripts
-- `sections/academic_projects.tex` — academic or technical projects
-- `sections/teaching_experience.tex` — teaching, tutoring, mentoring
-- `sections/honors_awards.tex` — scholarships, awards, grants
-- `sections/skills.tex` — methods, technical skills, languages
-- `sections/service_leadership.tex` — service, outreach, leadership
+- `resume.tex` — name, target field, contact links, and section order
+- `sections/profile.tex` — academic profile and intended direction
+- `sections/education.tex` — degrees, certificates, continuing education
+- `sections/coursework.tex` — program-relevant courses or preparation
+- `sections/academic_projects.tex` — course, certificate, independent, or portfolio projects
+- `sections/skills.tex` — academic, technical, and language skills
+- `sections/experience.tex` — work, internship, volunteer, or transferable experience
+- `sections/honors_awards.tex` — scholarships, awards, honors, certificates
+- `sections/service_leadership.tex` — activities, service, outreach, leadership
+- `sections/publications.tex` — optional papers, posters, talks, portfolios, or public-facing work
 
 ## Suggested section order
 
-For research-oriented CVs, prioritize academic evidence:
+For master's applications or career-transition CVs, prioritize preparation and fit:
 
-1. Research interests
+1. Academic profile
 2. Education
-3. Research experience
-4. Publications and presentations
-5. Academic projects
-6. Teaching and mentoring
+3. Relevant coursework
+4. Selected projects
+5. Skills
+6. Experience
 7. Honors and awards
-8. Skills
-9. Service and leadership
+8. Activities, service, and leadership
+9. Publications and presentations, if applicable
 
-For a more technical or professional CV, move `academic_projects`, `skills`, or relevant work experience higher.
+For a more research-oriented application, move research projects, thesis work, and publications higher. For a professional program, move practical projects, skills, and relevant experience higher.
 
 ## Notes
 
-- Keep descriptions evidence-based: research question, method, contribution, result.
-- If there are no publications, rename the section to `Presentations` or remove it.
+- Keep descriptions evidence-based: preparation, method, contribution, result.
+- Do not force every section. Remove optional sections that do not strengthen the application.
+- If there are no publications, remove `sections/publications.tex` from `resume.tex` or rename the section to `Presentations` or `Portfolio`.
